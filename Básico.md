@@ -32,3 +32,5 @@ int tam;
 tam = vetor.size()
 //tam = 2
 ```
+### swap
+Troca os valores de dois vetores. 
